@@ -1,0 +1,43 @@
+﻿# Dependencies
+node_modules/
+.packages
+
+# Build outputs
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Logs
+logs/
+*.log
+
+# Test
+coverage/
+
+# Docker
+docker-compose.override.yml
